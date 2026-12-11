@@ -39,4 +39,4 @@ strict = true
 files = ["src/pinduoduo"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "docs", "examples", "tests", ".env.example", "README.md", "pyproject.toml"]
+include = ["src", "docs", "examples", "scripts", "tests", ".env.example", "README.md", "pyproject.toml"]
