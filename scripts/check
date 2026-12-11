@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+python -m ruff check .
+python -m mypy
+python -m pytest -q -m 'not integration'
+python -m build

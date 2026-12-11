@@ -1,0 +1,1547 @@
+{
+  "pdd.erp.order.sync": {
+    "access": "seller",
+    "scope": "pdd.erp.order.sync",
+    "read_only": false
+  },
+  "pdd.mille.query.buy.order.split.bill.amount": {
+    "access": "seller",
+    "scope": "pdd.mille.query.buy.order.split.bill.amount",
+    "read_only": true
+  },
+  "pdd.order.account.attachment.upload": {
+    "access": "seller",
+    "scope": "pdd.order.account.attachment.upload",
+    "read_only": false
+  },
+  "pdd.order.basic.list.get": {
+    "access": "seller",
+    "scope": "pdd.order.basic.list.get",
+    "read_only": true
+  },
+  "pdd.order.information.get": {
+    "access": "seller",
+    "scope": "pdd.order.information.get",
+    "read_only": true
+  },
+  "pdd.order.list.get": {
+    "access": "seller",
+    "scope": "pdd.order.list.get",
+    "read_only": true
+  },
+  "pdd.order.merge.ship.order.group": {
+    "access": "seller",
+    "scope": "pdd.order.merge.ship.order.group",
+    "read_only": false
+  },
+  "pdd.order.note.update": {
+    "access": "seller",
+    "scope": "pdd.order.note.update",
+    "read_only": false
+  },
+  "pdd.order.number.list.increment.get": {
+    "access": "seller",
+    "scope": "pdd.order.number.list.increment.get",
+    "read_only": true
+  },
+  "pdd.order.promise.info.get": {
+    "access": "seller",
+    "scope": "pdd.order.promise.info.get",
+    "read_only": true
+  },
+  "pdd.order.promotion.get": {
+    "access": "seller",
+    "scope": "pdd.order.promotion.get",
+    "read_only": true
+  },
+  "pdd.order.review.info": {
+    "access": "seller",
+    "scope": "pdd.order.review.info",
+    "read_only": true
+  },
+  "pdd.order.search.order": {
+    "access": "seller",
+    "scope": "pdd.order.search.order",
+    "read_only": true
+  },
+  "pdd.order.service.benefit.update": {
+    "access": "seller",
+    "scope": "pdd.order.service.benefit.update",
+    "read_only": false
+  },
+  "pdd.order.specific.order.information.get": {
+    "access": "seller",
+    "scope": "pdd.order.specific.order.information.get",
+    "read_only": true
+  },
+  "pdd.order.status.get": {
+    "access": "seller",
+    "scope": "pdd.order.status.get",
+    "read_only": true
+  },
+  "pdd.order.submall.information.get": {
+    "access": "seller",
+    "scope": "pdd.order.submall.information.get",
+    "read_only": true
+  },
+  "pdd.order.submall.list.get": {
+    "access": "seller",
+    "scope": "pdd.order.submall.list.get",
+    "read_only": true
+  },
+  "pdd.order.tradein.info": {
+    "access": "seller",
+    "scope": "pdd.order.tradein.info",
+    "read_only": true
+  },
+  "pdd.order.tradein.post.sn": {
+    "access": "seller",
+    "scope": "pdd.order.tradein.post.sn",
+    "read_only": false
+  },
+  "pdd.order.update.address": {
+    "access": "seller",
+    "scope": "pdd.order.update.address",
+    "read_only": false
+  },
+  "pdd.order.upload.delivery.feature": {
+    "access": "seller",
+    "scope": "pdd.order.upload.delivery.feature",
+    "read_only": false
+  },
+  "pdd.order.upload.delivery.iden.info": {
+    "access": "seller",
+    "scope": "pdd.order.upload.delivery.iden.info",
+    "read_only": false
+  },
+  "pdd.order.upload.extra.logistics": {
+    "access": "seller",
+    "scope": "pdd.order.upload.extra.logistics",
+    "read_only": false
+  },
+  "pdd.order.upload.relation.logistics": {
+    "access": "seller",
+    "scope": "pdd.order.upload.relation.logistics",
+    "read_only": false
+  },
+  "pdd.order.virtual.information.get": {
+    "access": "seller",
+    "scope": "pdd.order.virtual.information.get",
+    "read_only": true
+  },
+  "pdd.survey.query.special.survey": {
+    "access": "seller",
+    "scope": "pdd.survey.query.special.survey",
+    "read_only": true
+  },
+  "pdd.nextone.logistics.warehouse.update": {
+    "access": "seller",
+    "scope": "pdd.nextone.logistics.warehouse.update",
+    "read_only": false
+  },
+  "pdd.rdc.pddgenius.sendgoods.cancel": {
+    "access": "seller",
+    "scope": "pdd.rdc.pddgenius.sendgoods.cancel",
+    "read_only": false
+  },
+  "pdd.refund.address.list.get": {
+    "access": "seller",
+    "scope": "pdd.refund.address.list.get",
+    "read_only": true
+  },
+  "pdd.refund.agree": {
+    "access": "seller",
+    "scope": "pdd.refund.agree",
+    "read_only": false
+  },
+  "pdd.refund.exchange.shipping": {
+    "access": "seller",
+    "scope": "pdd.refund.exchange.shipping",
+    "read_only": false
+  },
+  "pdd.refund.images.get": {
+    "access": "seller",
+    "scope": "pdd.refund.images.get",
+    "read_only": true
+  },
+  "pdd.refund.information.get": {
+    "access": "seller",
+    "scope": "pdd.refund.information.get",
+    "read_only": true
+  },
+  "pdd.refund.list.increment.get": {
+    "access": "seller",
+    "scope": "pdd.refund.list.increment.get",
+    "read_only": true
+  },
+  "pdd.refund.returngoods.agree": {
+    "access": "seller",
+    "scope": "pdd.refund.returngoods.agree",
+    "read_only": false
+  },
+  "pdd.refund.status.check": {
+    "access": "seller",
+    "scope": "pdd.refund.status.check",
+    "read_only": true
+  },
+  "pdd.cross.pack.store.operate.notification": {
+    "access": "seller",
+    "scope": "pdd.cross.pack.store.operate.notification",
+    "read_only": false
+  },
+  "pdd.cross.tail.multi.site.sync": {
+    "access": "seller",
+    "scope": "pdd.cross.tail.multi.site.sync",
+    "read_only": false
+  },
+  "pdd.delivery.receipt.image.upload": {
+    "access": "seller",
+    "scope": "pdd.delivery.receipt.image.upload",
+    "read_only": false
+  },
+  "pdd.logistics.address.get": {
+    "access": "seller",
+    "scope": "pdd.logistics.address.get",
+    "read_only": true
+  },
+  "pdd.logistics.available.company.recommend": {
+    "access": "seller",
+    "scope": "pdd.logistics.available.company.recommend",
+    "read_only": true
+  },
+  "pdd.logistics.companies.get": {
+    "access": "seller",
+    "scope": "pdd.logistics.companies.get",
+    "read_only": true
+  },
+  "pdd.logistics.isv.trace.notify.sub": {
+    "access": "seller",
+    "scope": "pdd.logistics.isv.trace.notify.sub",
+    "read_only": false
+  },
+  "pdd.logistics.online.send": {
+    "access": "seller",
+    "scope": "pdd.logistics.online.send",
+    "read_only": false
+  },
+  "pdd.logistics.ordertrace.get": {
+    "access": "seller",
+    "scope": "pdd.logistics.ordertrace.get",
+    "read_only": true
+  },
+  "pdd.logistics.promised.cloud.warehouse.assess": {
+    "access": "seller",
+    "scope": "pdd.logistics.promised.cloud.warehouse.assess",
+    "read_only": false
+  },
+  "pdd.tail.express.trace.sync": {
+    "access": "seller",
+    "scope": "pdd.tail.express.trace.sync",
+    "read_only": false
+  },
+  "pdd.conso.waybill.intercept.apply": {
+    "access": "seller",
+    "scope": "pdd.conso.waybill.intercept.apply",
+    "read_only": false
+  },
+  "pdd.cross.cabinet.recycle.order": {
+    "access": "seller",
+    "scope": "pdd.cross.cabinet.recycle.order",
+    "read_only": false
+  },
+  "pdd.tail.express.sync.jt": {
+    "access": "seller",
+    "scope": "pdd.tail.express.sync.jt",
+    "read_only": false
+  },
+  "pdd.tail.rural.express.trace.sync": {
+    "access": "seller",
+    "scope": "pdd.tail.rural.express.trace.sync",
+    "read_only": false
+  },
+  "pdd.service.ticket.contact.virtual.number.get": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.contact.virtual.number.get",
+    "read_only": false
+  },
+  "pdd.service.ticket.express.callback": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.express.callback",
+    "read_only": false
+  },
+  "pdd.service.ticket.express.return.get": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.express.return.get",
+    "read_only": false
+  },
+  "pdd.service.ticket.inspect.callback": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.inspect.callback",
+    "read_only": false
+  },
+  "pdd.service.ticket.operation.change": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.operation.change",
+    "read_only": false
+  },
+  "pdd.service.ticket.result.callback": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.result.callback",
+    "read_only": false
+  },
+  "pdd.service.ticket.review.callback": {
+    "access": "seller",
+    "scope": "pdd.service.ticket.review.callback",
+    "read_only": false
+  },
+  "pdd.sim.auth.id.sync": {
+    "access": "seller",
+    "scope": "pdd.sim.auth.id.sync",
+    "read_only": false
+  },
+  "pdd.sim.process.result.notify": {
+    "access": "seller",
+    "scope": "pdd.sim.process.result.notify",
+    "read_only": false
+  },
+  "pdd.sim.serial.no.validate": {
+    "access": "seller",
+    "scope": "pdd.sim.serial.no.validate",
+    "read_only": false
+  },
+  "pdd.virtual.game.server.query": {
+    "access": "seller",
+    "scope": "pdd.virtual.game.server.query",
+    "read_only": true
+  },
+  "pdd.virtual.mobile.charge.notify": {
+    "access": "seller",
+    "scope": "pdd.virtual.mobile.charge.notify",
+    "read_only": false
+  },
+  "pdd.warranty.orders.increment.get": {
+    "access": "seller",
+    "scope": "pdd.warranty.orders.increment.get",
+    "read_only": true
+  },
+  "pdd.sim.direct.order.push": {
+    "access": "seller",
+    "scope": "pdd.sim.direct.order.push",
+    "read_only": false
+  },
+  "pdd.delete.draft.commit": {
+    "access": "seller",
+    "scope": "pdd.delete.draft.commit",
+    "read_only": false
+  },
+  "pdd.delete.goods.commit": {
+    "access": "seller",
+    "scope": "pdd.delete.goods.commit",
+    "read_only": false
+  },
+  "pdd.goods.add": {
+    "access": "seller",
+    "scope": "pdd.goods.add",
+    "read_only": false
+  },
+  "pdd.goods.authorization.cats": {
+    "access": "seller",
+    "scope": "pdd.goods.authorization.cats",
+    "read_only": true
+  },
+  "pdd.goods.cat.rule.get": {
+    "access": "seller",
+    "scope": "pdd.goods.cat.rule.get",
+    "read_only": true
+  },
+  "pdd.goods.cat.template.get": {
+    "access": "seller",
+    "scope": "pdd.goods.cat.template.get",
+    "read_only": true
+  },
+  "pdd.goods.cats.get": {
+    "access": "public",
+    "scope": "pdd.goods.cats.get",
+    "read_only": true
+  },
+  "pdd.goods.certificate.create": {
+    "access": "seller",
+    "scope": "pdd.goods.certificate.create",
+    "read_only": false
+  },
+  "pdd.goods.certificate.delete": {
+    "access": "seller",
+    "scope": "pdd.goods.certificate.delete",
+    "read_only": false
+  },
+  "pdd.goods.certificate.edit": {
+    "access": "seller",
+    "scope": "pdd.goods.certificate.edit",
+    "read_only": false
+  },
+  "pdd.goods.certificate.image.upload": {
+    "access": "seller",
+    "scope": "pdd.goods.certificate.image.upload",
+    "read_only": false
+  },
+  "pdd.goods.certificate.query": {
+    "access": "seller",
+    "scope": "pdd.goods.certificate.query",
+    "read_only": true
+  },
+  "pdd.goods.child.sku.edit": {
+    "access": "seller",
+    "scope": "pdd.goods.child.sku.edit",
+    "read_only": false
+  },
+  "pdd.goods.commit.detail.get": {
+    "access": "seller",
+    "scope": "pdd.goods.commit.detail.get",
+    "read_only": true
+  },
+  "pdd.goods.commit.list.get": {
+    "access": "seller",
+    "scope": "pdd.goods.commit.list.get",
+    "read_only": true
+  },
+  "pdd.goods.commit.status.get": {
+    "access": "seller",
+    "scope": "pdd.goods.commit.status.get",
+    "read_only": true
+  },
+  "pdd.goods.country.get": {
+    "access": "seller",
+    "scope": "pdd.goods.country.get",
+    "read_only": true
+  },
+  "pdd.goods.cps.mall.unit.change": {
+    "access": "seller",
+    "scope": "pdd.goods.cps.mall.unit.change",
+    "read_only": false
+  },
+  "pdd.goods.cps.mall.unit.query": {
+    "access": "seller",
+    "scope": "pdd.goods.cps.mall.unit.query",
+    "read_only": true
+  },
+  "pdd.goods.cps.unit.change": {
+    "access": "seller",
+    "scope": "pdd.goods.cps.unit.change",
+    "read_only": false
+  },
+  "pdd.goods.cps.unit.create": {
+    "access": "seller",
+    "scope": "pdd.goods.cps.unit.create",
+    "read_only": false
+  },
+  "pdd.goods.cps.unit.delete": {
+    "access": "seller",
+    "scope": "pdd.goods.cps.unit.delete",
+    "read_only": false
+  },
+  "pdd.goods.cps.unit.query": {
+    "access": "seller",
+    "scope": "pdd.goods.cps.unit.query",
+    "read_only": true
+  },
+  "pdd.goods.detail.get": {
+    "access": "seller",
+    "scope": "pdd.goods.detail.get",
+    "read_only": true
+  },
+  "pdd.goods.edit.goods.commit": {
+    "access": "seller",
+    "scope": "pdd.goods.edit.goods.commit",
+    "read_only": false
+  },
+  "pdd.goods.file.info.get": {
+    "access": "seller",
+    "scope": "pdd.goods.file.info.get",
+    "read_only": true
+  },
+  "pdd.goods.filespace.image.upload": {
+    "access": "seller",
+    "scope": "pdd.goods.filespace.image.upload",
+    "read_only": false
+  },
+  "pdd.goods.get.relation": {
+    "access": "seller",
+    "scope": "pdd.goods.get.relation",
+    "read_only": true
+  },
+  "pdd.goods.image.upload": {
+    "access": "seller",
+    "scope": "pdd.goods.image.upload",
+    "read_only": false
+  },
+  "pdd.goods.img.upload": {
+    "access": "seller",
+    "scope": "pdd.goods.img.upload",
+    "read_only": false
+  },
+  "pdd.goods.information.get": {
+    "access": "seller",
+    "scope": "pdd.goods.information.get",
+    "read_only": true
+  },
+  "pdd.goods.information.update": {
+    "access": "seller",
+    "scope": "pdd.goods.information.update",
+    "read_only": false
+  },
+  "pdd.goods.latest.commit.status.get": {
+    "access": "seller",
+    "scope": "pdd.goods.latest.commit.status.get",
+    "read_only": true
+  },
+  "pdd.goods.list.get": {
+    "access": "seller",
+    "scope": "pdd.goods.list.get",
+    "read_only": true
+  },
+  "pdd.goods.logistics.ser.template.detail": {
+    "access": "seller",
+    "scope": "pdd.goods.logistics.ser.template.detail",
+    "read_only": true
+  },
+  "pdd.goods.logistics.ser.template.list": {
+    "access": "seller",
+    "scope": "pdd.goods.logistics.ser.template.list",
+    "read_only": true
+  },
+  "pdd.goods.logistics.template.create": {
+    "access": "seller",
+    "scope": "pdd.goods.logistics.template.create",
+    "read_only": false
+  },
+  "pdd.goods.logistics.template.get": {
+    "access": "seller",
+    "scope": "pdd.goods.logistics.template.get",
+    "read_only": true
+  },
+  "pdd.goods.material.create": {
+    "access": "seller",
+    "scope": "pdd.goods.material.create",
+    "read_only": false
+  },
+  "pdd.goods.material.delete": {
+    "access": "seller",
+    "scope": "pdd.goods.material.delete",
+    "read_only": false
+  },
+  "pdd.goods.material.query": {
+    "access": "seller",
+    "scope": "pdd.goods.material.query",
+    "read_only": true
+  },
+  "pdd.goods.opt.get": {
+    "access": "public",
+    "scope": "pdd.goods.opt.get",
+    "read_only": true
+  },
+  "pdd.goods.outer.cat.mapping.get": {
+    "access": "seller",
+    "scope": "pdd.goods.outer.cat.mapping.get",
+    "read_only": true
+  },
+  "pdd.goods.price.check": {
+    "access": "seller",
+    "scope": "pdd.goods.price.check",
+    "read_only": false
+  },
+  "pdd.goods.quantity.update": {
+    "access": "seller",
+    "scope": "pdd.goods.quantity.update",
+    "read_only": false
+  },
+  "pdd.goods.sale.status.set": {
+    "access": "seller",
+    "scope": "pdd.goods.sale.status.set",
+    "read_only": false
+  },
+  "pdd.goods.sizespec.class.get": {
+    "access": "seller",
+    "scope": "pdd.goods.sizespec.class.get",
+    "read_only": true
+  },
+  "pdd.goods.sizespec.meta.get": {
+    "access": "seller",
+    "scope": "pdd.goods.sizespec.meta.get",
+    "read_only": true
+  },
+  "pdd.goods.sizespec.templates.get": {
+    "access": "seller",
+    "scope": "pdd.goods.sizespec.templates.get",
+    "read_only": true
+  },
+  "pdd.goods.sku.price.update": {
+    "access": "seller",
+    "scope": "pdd.goods.sku.price.update",
+    "read_only": false
+  },
+  "pdd.goods.skus.get": {
+    "access": "seller",
+    "scope": "pdd.goods.skus.get",
+    "read_only": true
+  },
+  "pdd.goods.sn.img.upload": {
+    "access": "seller",
+    "scope": "pdd.goods.sn.img.upload",
+    "read_only": false
+  },
+  "pdd.goods.spec.get": {
+    "access": "seller",
+    "scope": "pdd.goods.spec.get",
+    "read_only": true
+  },
+  "pdd.goods.spec.id.get": {
+    "access": "seller",
+    "scope": "pdd.goods.spec.id.get",
+    "read_only": false
+  },
+  "pdd.goods.spu.get": {
+    "access": "seller",
+    "scope": "pdd.goods.spu.get",
+    "read_only": true
+  },
+  "pdd.goods.spu.search": {
+    "access": "seller",
+    "scope": "pdd.goods.spu.search",
+    "read_only": true
+  },
+  "pdd.goods.submit.goods.commit": {
+    "access": "seller",
+    "scope": "pdd.goods.submit.goods.commit",
+    "read_only": false
+  },
+  "pdd.goods.template.property.value.search": {
+    "access": "seller",
+    "scope": "pdd.goods.template.property.value.search",
+    "read_only": true
+  },
+  "pdd.goods.video.upload": {
+    "access": "seller",
+    "scope": "pdd.goods.video.upload",
+    "read_only": false
+  },
+  "pdd.goods.video.upload.part": {
+    "access": "seller",
+    "scope": "pdd.goods.video.upload.part",
+    "read_only": false
+  },
+  "pdd.goods.video.upload.part.complete": {
+    "access": "seller",
+    "scope": "pdd.goods.video.upload.part.complete",
+    "read_only": false
+  },
+  "pdd.goods.video.upload.part.init": {
+    "access": "seller",
+    "scope": "pdd.goods.video.upload.part.init",
+    "read_only": false
+  },
+  "pdd.gooods.sku.measurement.list": {
+    "access": "seller",
+    "scope": "pdd.gooods.sku.measurement.list",
+    "read_only": true
+  },
+  "pdd.one.express.cost.template": {
+    "access": "seller",
+    "scope": "pdd.one.express.cost.template",
+    "read_only": false
+  },
+  "pdd.ddk.cashgift.create": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.cashgift.create",
+    "read_only": false
+  },
+  "pdd.ddk.cashgift.data.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.cashgift.data.query",
+    "read_only": true
+  },
+  "pdd.ddk.cashgift.status.update": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.cashgift.status.update",
+    "read_only": false
+  },
+  "pdd.ddk.cms.prom.url.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.cms.prom.url.generate",
+    "read_only": false
+  },
+  "pdd.ddk.goods.detail": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.detail",
+    "read_only": true
+  },
+  "pdd.ddk.goods.pid.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.pid.generate",
+    "read_only": false
+  },
+  "pdd.ddk.goods.pid.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.pid.query",
+    "read_only": true
+  },
+  "pdd.ddk.goods.promotion.right.auth": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.promotion.right.auth",
+    "read_only": false
+  },
+  "pdd.ddk.goods.promotion.url.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.promotion.url.generate",
+    "read_only": false
+  },
+  "pdd.ddk.goods.recommend.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.recommend.get",
+    "read_only": true
+  },
+  "pdd.ddk.goods.search": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.search",
+    "read_only": true
+  },
+  "pdd.ddk.goods.zs.unit.url.gen": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.goods.zs.unit.url.gen",
+    "read_only": false
+  },
+  "pdd.ddk.member.authority.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.member.authority.query",
+    "read_only": true
+  },
+  "pdd.ddk.order.detail.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.order.detail.get",
+    "read_only": true
+  },
+  "pdd.ddk.order.list.increment.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.order.list.increment.get",
+    "read_only": true
+  },
+  "pdd.ddk.order.list.range.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.order.list.range.get",
+    "read_only": true
+  },
+  "pdd.ddk.pid.mediaid.bind": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.pid.mediaid.bind",
+    "read_only": false
+  },
+  "pdd.ddk.promotion.goods.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.promotion.goods.query",
+    "read_only": true
+  },
+  "pdd.ddk.report.img.upload": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.report.img.upload",
+    "read_only": false
+  },
+  "pdd.ddk.report.video.upload": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.report.video.upload",
+    "read_only": false
+  },
+  "pdd.ddk.report.video.upload.part": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.report.video.upload.part",
+    "read_only": false
+  },
+  "pdd.ddk.report.video.upload.part.complete": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.report.video.upload.part.complete",
+    "read_only": false
+  },
+  "pdd.ddk.report.video.upload.part.init": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.report.video.upload.part.init",
+    "read_only": false
+  },
+  "pdd.ddk.resource.url.gen": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.resource.url.gen",
+    "read_only": false
+  },
+  "pdd.ddk.rp.prom.url.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.rp.prom.url.generate",
+    "read_only": false
+  },
+  "pdd.ddk.statistics.data.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.statistics.data.query",
+    "read_only": true
+  },
+  "pdd.ddk.tmc.activity.list": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.tmc.activity.list",
+    "read_only": true
+  },
+  "pdd.ddk.url.short.parse": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.url.short.parse",
+    "read_only": true
+  },
+  "pdd.ddk.weapp.qrcode.url.gen": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.weapp.qrcode.url.gen",
+    "read_only": false
+  },
+  "pdd.ddk.all.order.list.increment.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.all.order.list.increment.get",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.cashgift.create": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.cashgift.create",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.cashgift.status.update": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.cashgift.status.update",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.cms.prom.url.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.cms.prom.url.generate",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.goods.detail": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.detail",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.goods.pid.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.pid.generate",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.goods.pid.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.pid.query",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.goods.prom.url.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.prom.url.generate",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.goods.recommend.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.recommend.get",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.goods.search": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.search",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.goods.zs.unit.url.gen": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.goods.zs.unit.url.gen",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.member.authority.query": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.member.authority.query",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.order.detail.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.order.detail.get",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.order.list.increment.get": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.order.list.increment.get",
+    "read_only": true
+  },
+  "pdd.ddk.oauth.pid.mediaid.bind": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.pid.mediaid.bind",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.resource.url.gen": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.resource.url.gen",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.rp.prom.url.generate": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.rp.prom.url.generate",
+    "read_only": false
+  },
+  "pdd.ddk.oauth.weapp.qrcode.url.gen": {
+    "access": "affiliate",
+    "scope": "pdd.ddk.oauth.weapp.qrcode.url.gen",
+    "read_only": false
+  },
+  "pdd.promotion.goods.coupon.list.get": {
+    "access": "seller",
+    "scope": "pdd.promotion.goods.coupon.list.get",
+    "read_only": true
+  },
+  "pdd.promotion.limited.activity.cancel": {
+    "access": "seller",
+    "scope": "pdd.promotion.limited.activity.cancel",
+    "read_only": false
+  },
+  "pdd.promotion.limited.activity.create": {
+    "access": "seller",
+    "scope": "pdd.promotion.limited.activity.create",
+    "read_only": false
+  },
+  "pdd.promotion.limited.discount.list.get": {
+    "access": "seller",
+    "scope": "pdd.promotion.limited.discount.list.get",
+    "read_only": true
+  },
+  "pdd.promotion.limited.qualified.goods.get": {
+    "access": "seller",
+    "scope": "pdd.promotion.limited.qualified.goods.get",
+    "read_only": true
+  },
+  "pdd.promotion.limited.qualified.sku.get": {
+    "access": "seller",
+    "scope": "pdd.promotion.limited.qualified.sku.get",
+    "read_only": true
+  },
+  "pdd.promotion.merchant.coupon.list.get": {
+    "access": "seller",
+    "scope": "pdd.promotion.merchant.coupon.list.get",
+    "read_only": true
+  },
+  "pdd.reserved.medicine.logistics.upload": {
+    "access": "seller",
+    "scope": "pdd.reserved.medicine.logistics.upload",
+    "read_only": false
+  },
+  "pdd.voucher.appointment.info.send": {
+    "access": "seller",
+    "scope": "pdd.voucher.appointment.info.send",
+    "read_only": false
+  },
+  "pdd.voucher.ota.card.prepare.verification": {
+    "access": "seller",
+    "scope": "pdd.voucher.ota.card.prepare.verification",
+    "read_only": false
+  },
+  "pdd.voucher.ota.card.verification": {
+    "access": "seller",
+    "scope": "pdd.voucher.ota.card.verification",
+    "read_only": false
+  },
+  "pdd.voucher.physical.goods.send": {
+    "access": "seller",
+    "scope": "pdd.voucher.physical.goods.send",
+    "read_only": false
+  },
+  "pdd.voucher.realtime.verify.sync": {
+    "access": "seller",
+    "scope": "pdd.voucher.realtime.verify.sync",
+    "read_only": false
+  },
+  "pdd.voucher.virtual.card.batch.add": {
+    "access": "seller",
+    "scope": "pdd.voucher.virtual.card.batch.add",
+    "read_only": false
+  },
+  "pdd.voucher.virtual.card.verification": {
+    "access": "seller",
+    "scope": "pdd.voucher.virtual.card.verification",
+    "read_only": false
+  },
+  "pdd.voucher.voucher.complain": {
+    "access": "seller",
+    "scope": "pdd.voucher.voucher.complain",
+    "read_only": false
+  },
+  "pdd.voucher.voucher.info.send": {
+    "access": "seller",
+    "scope": "pdd.voucher.voucher.info.send",
+    "read_only": false
+  },
+  "pdd.einvoice.info.query": {
+    "access": "seller",
+    "scope": "pdd.einvoice.info.query",
+    "read_only": true
+  },
+  "pdd.invoice.application.query": {
+    "access": "seller",
+    "scope": "pdd.invoice.application.query",
+    "read_only": true
+  },
+  "pdd.invoice.detail.invalid": {
+    "access": "seller",
+    "scope": "pdd.invoice.detail.invalid",
+    "read_only": false
+  },
+  "pdd.invoice.detail.upload": {
+    "access": "seller",
+    "scope": "pdd.invoice.detail.upload",
+    "read_only": false
+  },
+  "pdd.mall.cps.protocol.status.query": {
+    "access": "seller",
+    "scope": "pdd.mall.cps.protocol.status.query",
+    "read_only": true
+  },
+  "pdd.mall.info.get": {
+    "access": "seller",
+    "scope": "pdd.mall.info.get",
+    "read_only": true
+  },
+  "pdd.mall.notification.type.show.check": {
+    "access": "seller",
+    "scope": "pdd.mall.notification.type.show.check",
+    "read_only": true
+  },
+  "pdd.trace.source.upload.code.info": {
+    "access": "seller",
+    "scope": "pdd.trace.source.upload.code.info",
+    "read_only": false
+  },
+  "pdd.trace.source.upload.plan.info": {
+    "access": "seller",
+    "scope": "pdd.trace.source.upload.plan.info",
+    "read_only": false
+  },
+  "pdd.trace.source.query.goods.info": {
+    "access": "seller",
+    "scope": "pdd.trace.source.query.goods.info",
+    "read_only": true
+  },
+  "pdd.open.decrypt.batch": {
+    "access": "seller",
+    "scope": "pdd.open.decrypt.batch",
+    "read_only": false
+  },
+  "pdd.open.decrypt.mask.batch": {
+    "access": "seller",
+    "scope": "pdd.open.decrypt.mask.batch",
+    "read_only": false
+  },
+  "pdd.open.kms.encrypt.batch": {
+    "access": "seller",
+    "scope": "pdd.open.kms.encrypt.batch",
+    "read_only": false
+  },
+  "pdd.open.virtual.number.check": {
+    "access": "seller",
+    "scope": "pdd.open.virtual.number.check",
+    "read_only": false
+  },
+  "pdd.pop.auth.token.create": {
+    "access": "seller",
+    "scope": "pdd.pop.auth.token.create",
+    "read_only": false
+  },
+  "pdd.pop.mall.bind.relation.report": {
+    "access": "seller",
+    "scope": "pdd.pop.mall.bind.relation.report",
+    "read_only": false
+  },
+  "pdd.pop.mall.bind.ticket.get": {
+    "access": "seller",
+    "scope": "pdd.pop.mall.bind.ticket.get",
+    "read_only": false
+  },
+  "pdd.pop.mall.bind.token.get": {
+    "access": "seller",
+    "scope": "pdd.pop.mall.bind.token.get",
+    "read_only": false
+  },
+  "pdd.time.get": {
+    "access": "public",
+    "scope": "pdd.time.get",
+    "read_only": true
+  },
+  "pdd.conso.trck.relation.sync": {
+    "access": "seller",
+    "scope": "pdd.conso.trck.relation.sync",
+    "read_only": false
+  },
+  "pdd.express.add.depot": {
+    "access": "seller",
+    "scope": "pdd.express.add.depot",
+    "read_only": false
+  },
+  "pdd.express.change.depot.info": {
+    "access": "seller",
+    "scope": "pdd.express.change.depot.info",
+    "read_only": false
+  },
+  "pdd.express.depot.info.get": {
+    "access": "seller",
+    "scope": "pdd.express.depot.info.get",
+    "read_only": true
+  },
+  "pdd.express.depot.list.get": {
+    "access": "seller",
+    "scope": "pdd.express.depot.list.get",
+    "read_only": true
+  },
+  "pdd.express.search.depot": {
+    "access": "seller",
+    "scope": "pdd.express.search.depot",
+    "read_only": true
+  },
+  "pdd.stock.goods.id.to.sku.query": {
+    "access": "seller",
+    "scope": "pdd.stock.goods.id.to.sku.query",
+    "read_only": true
+  },
+  "pdd.stock.ware.create": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.create",
+    "read_only": false
+  },
+  "pdd.stock.ware.delete": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.delete",
+    "read_only": false
+  },
+  "pdd.stock.ware.detail.query": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.detail.query",
+    "read_only": true
+  },
+  "pdd.stock.ware.info.list": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.info.list",
+    "read_only": true
+  },
+  "pdd.stock.ware.list": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.list",
+    "read_only": true
+  },
+  "pdd.stock.ware.move": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.move",
+    "read_only": false
+  },
+  "pdd.stock.ware.sku.update": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.sku.update",
+    "read_only": false
+  },
+  "pdd.stock.ware.update": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.update",
+    "read_only": false
+  },
+  "pdd.stock.ware.warehouse.query": {
+    "access": "seller",
+    "scope": "pdd.stock.ware.warehouse.query",
+    "read_only": true
+  },
+  "pdd.pmc.accrue.query": {
+    "access": "seller",
+    "scope": "pdd.pmc.accrue.query",
+    "read_only": true
+  },
+  "pdd.pmc.user.cancel": {
+    "access": "seller",
+    "scope": "pdd.pmc.user.cancel",
+    "read_only": false
+  },
+  "pdd.pmc.user.get": {
+    "access": "seller",
+    "scope": "pdd.pmc.user.get",
+    "read_only": true
+  },
+  "pdd.pmc.user.permit": {
+    "access": "seller",
+    "scope": "pdd.pmc.user.permit",
+    "read_only": false
+  },
+  "pdd.cloud.print": {
+    "access": "seller",
+    "scope": "pdd.cloud.print",
+    "read_only": false
+  },
+  "pdd.cloud.print.task.query": {
+    "access": "seller",
+    "scope": "pdd.cloud.print.task.query",
+    "read_only": true
+  },
+  "pdd.cloud.print.verify.code": {
+    "access": "seller",
+    "scope": "pdd.cloud.print.verify.code",
+    "read_only": false
+  },
+  "pdd.cloud.printer.bind": {
+    "access": "seller",
+    "scope": "pdd.cloud.printer.bind",
+    "read_only": false
+  },
+  "pdd.cloud.printer.setting": {
+    "access": "seller",
+    "scope": "pdd.cloud.printer.setting",
+    "read_only": false
+  },
+  "pdd.cloud.printer.status.query": {
+    "access": "seller",
+    "scope": "pdd.cloud.printer.status.query",
+    "read_only": true
+  },
+  "pdd.cloudprint.customares.get": {
+    "access": "seller",
+    "scope": "pdd.cloudprint.customares.get",
+    "read_only": true
+  },
+  "pdd.cloudprint.stdtemplates.get": {
+    "access": "seller",
+    "scope": "pdd.cloudprint.stdtemplates.get",
+    "read_only": true
+  },
+  "pdd.waybill.cancel": {
+    "access": "seller",
+    "scope": "pdd.waybill.cancel",
+    "read_only": false
+  },
+  "pdd.waybill.get": {
+    "access": "seller",
+    "scope": "pdd.waybill.get",
+    "read_only": false
+  },
+  "pdd.waybill.query.by.waybillcode": {
+    "access": "seller",
+    "scope": "pdd.waybill.query.by.waybillcode",
+    "read_only": true
+  },
+  "pdd.waybill.search": {
+    "access": "seller",
+    "scope": "pdd.waybill.search",
+    "read_only": true
+  },
+  "pdd.waybill.update": {
+    "access": "seller",
+    "scope": "pdd.waybill.update",
+    "read_only": false
+  },
+  "pdd.finance.balance.daily.bill.url.get": {
+    "access": "seller",
+    "scope": "pdd.finance.balance.daily.bill.url.get",
+    "read_only": true
+  },
+  "pdd.open.msg.service.send.express.msg": {
+    "access": "seller",
+    "scope": "pdd.open.msg.service.send.express.msg",
+    "read_only": false
+  },
+  "pdd.open.msg.send.result.receive": {
+    "access": "seller",
+    "scope": "pdd.open.msg.send.result.receive",
+    "read_only": false
+  },
+  "pdd.servicemarket.contract.search": {
+    "access": "seller",
+    "scope": "pdd.servicemarket.contract.search",
+    "read_only": true
+  },
+  "pdd.servicemarket.settlementbill.get": {
+    "access": "seller",
+    "scope": "pdd.servicemarket.settlementbill.get",
+    "read_only": true
+  },
+  "pdd.servicemarket.tradelist.get": {
+    "access": "seller",
+    "scope": "pdd.servicemarket.tradelist.get",
+    "read_only": true
+  },
+  "pdd.vas.order.search": {
+    "access": "seller",
+    "scope": "pdd.vas.order.search",
+    "read_only": true
+  },
+  "pdd.sms.detailbill.push": {
+    "access": "seller",
+    "scope": "pdd.sms.detailbill.push",
+    "read_only": false
+  },
+  "pdd.fds.order.get": {
+    "access": "seller",
+    "scope": "pdd.fds.order.get",
+    "read_only": true
+  },
+  "pdd.fds.order.list.get": {
+    "access": "seller",
+    "scope": "pdd.fds.order.list.get",
+    "read_only": true
+  },
+  "pdd.fds.role.get": {
+    "access": "seller",
+    "scope": "pdd.fds.role.get",
+    "read_only": true
+  },
+  "pdd.fds.waybill.cancel": {
+    "access": "seller",
+    "scope": "pdd.fds.waybill.cancel",
+    "read_only": false
+  },
+  "pdd.fds.waybill.get": {
+    "access": "seller",
+    "scope": "pdd.fds.waybill.get",
+    "read_only": false
+  },
+  "pdd.fds.waybill.return": {
+    "access": "seller",
+    "scope": "pdd.fds.waybill.return",
+    "read_only": false
+  },
+  "pdd.fds.waybill.return.slave": {
+    "access": "seller",
+    "scope": "pdd.fds.waybill.return.slave",
+    "read_only": false
+  },
+  "pdd.mall.info.group.add.store.post": {
+    "access": "seller",
+    "scope": "pdd.mall.info.group.add.store.post",
+    "read_only": false
+  },
+  "pdd.mall.info.group.list.store.get": {
+    "access": "seller",
+    "scope": "pdd.mall.info.group.list.store.get",
+    "read_only": true
+  },
+  "pdd.mall.info.group.query.post": {
+    "access": "seller",
+    "scope": "pdd.mall.info.group.query.post",
+    "read_only": true
+  },
+  "pdd.mall.info.group.remove.store.get": {
+    "access": "seller",
+    "scope": "pdd.mall.info.group.remove.store.get",
+    "read_only": false
+  },
+  "pdd.mall.info.store.create.post.nopoi": {
+    "access": "seller",
+    "scope": "pdd.mall.info.store.create.post.nopoi",
+    "read_only": false
+  },
+  "pdd.mall.info.store.get": {
+    "access": "seller",
+    "scope": "pdd.mall.info.store.get",
+    "read_only": true
+  },
+  "pdd.mall.info.store.update.post.nopoi": {
+    "access": "seller",
+    "scope": "pdd.mall.info.store.update.post.nopoi",
+    "read_only": false
+  },
+  "pdd.qrpay.payee.register": {
+    "access": "seller",
+    "scope": "pdd.qrpay.payee.register",
+    "read_only": false
+  },
+  "pdd.customs.send.goods.record": {
+    "access": "seller",
+    "scope": "pdd.customs.send.goods.record",
+    "read_only": false
+  },
+  "pdd.mall.info.bonded.warehouse.get": {
+    "access": "seller",
+    "scope": "pdd.mall.info.bonded.warehouse.get",
+    "read_only": true
+  },
+  "pdd.oversea.clearance.get": {
+    "access": "seller",
+    "scope": "pdd.oversea.clearance.get",
+    "read_only": false
+  },
+  "pdd.oversea.declaration.fail.notify": {
+    "access": "seller",
+    "scope": "pdd.oversea.declaration.fail.notify",
+    "read_only": false
+  },
+  "pdd.ticket.areacode.get": {
+    "access": "seller",
+    "scope": "pdd.ticket.areacode.get",
+    "read_only": true
+  },
+  "pdd.ticket.goods.query": {
+    "access": "seller",
+    "scope": "pdd.ticket.goods.query",
+    "read_only": true
+  },
+  "pdd.ticket.goods.upload": {
+    "access": "seller",
+    "scope": "pdd.ticket.goods.upload",
+    "read_only": false
+  },
+  "pdd.ticket.order.create.notifycation": {
+    "access": "seller",
+    "scope": "pdd.ticket.order.create.notifycation",
+    "read_only": false
+  },
+  "pdd.ticket.order.refund.notifycation": {
+    "access": "seller",
+    "scope": "pdd.ticket.order.refund.notifycation",
+    "read_only": false
+  },
+  "pdd.ticket.scenic.get": {
+    "access": "seller",
+    "scope": "pdd.ticket.scenic.get",
+    "read_only": true
+  },
+  "pdd.ticket.sku.rule.add": {
+    "access": "seller",
+    "scope": "pdd.ticket.sku.rule.add",
+    "read_only": false
+  },
+  "pdd.ticket.sku.rule.edit": {
+    "access": "seller",
+    "scope": "pdd.ticket.sku.rule.edit",
+    "read_only": false
+  },
+  "pdd.ticket.sku.rule.get": {
+    "access": "seller",
+    "scope": "pdd.ticket.sku.rule.get",
+    "read_only": true
+  },
+  "pdd.ticket.verification.notifycation": {
+    "access": "seller",
+    "scope": "pdd.ticket.verification.notifycation",
+    "read_only": false
+  },
+  "pdd.service.aftersales.appoint.notify": {
+    "access": "seller",
+    "scope": "pdd.service.aftersales.appoint.notify",
+    "read_only": false
+  },
+  "pdd.live.img.mall.upload": {
+    "access": "seller",
+    "scope": "pdd.live.img.mall.upload",
+    "read_only": false
+  },
+  "pdd.live.video.mall.create": {
+    "access": "seller",
+    "scope": "pdd.live.video.mall.create",
+    "read_only": false
+  },
+  "pdd.live.video.mall.querymallvideoauditstatus": {
+    "access": "seller",
+    "scope": "pdd.live.video.mall.querymallvideoauditstatus",
+    "read_only": true
+  },
+  "pdd.live.video.mall.upload.part": {
+    "access": "seller",
+    "scope": "pdd.live.video.mall.upload.part",
+    "read_only": false
+  },
+  "pdd.live.video.mall.upload.part.complete": {
+    "access": "seller",
+    "scope": "pdd.live.video.mall.upload.part.complete",
+    "read_only": false
+  },
+  "pdd.live.video.mall.upload.part.init": {
+    "access": "seller",
+    "scope": "pdd.live.video.mall.upload.part.init",
+    "read_only": false
+  },
+  "pdd.vivodeskwindow.queryresources": {
+    "access": "seller",
+    "scope": "pdd.vivodeskwindow.queryresources",
+    "read_only": true
+  },
+  "pdd.erp.order.list.get": {
+    "access": "seller",
+    "scope": "pdd.erp.order.list.get",
+    "read_only": true
+  },
+  "pdd.erp.oub.list.get": {
+    "access": "seller",
+    "scope": "pdd.erp.oub.list.get",
+    "read_only": true
+  },
+  "pdd.erp.refund.list.get": {
+    "access": "seller",
+    "scope": "pdd.erp.refund.list.get",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.courier.query": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.courier.query",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.payment.status": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.payment.status",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.predict.price": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.predict.price",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.receipt.cancel": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.cancel",
+    "read_only": false
+  },
+  "pdd.logistics.onlinedelivery.receipt.cancel.audit": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.cancel.audit",
+    "read_only": false
+  },
+  "pdd.logistics.onlinedelivery.receipt.create": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.create",
+    "read_only": false
+  },
+  "pdd.logistics.onlinedelivery.receipt.detail": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.detail",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.receipt.list": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.list",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.receipt.not.pay.list": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.not.pay.list",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.receipt.trigger.pay": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.trigger.pay",
+    "read_only": false
+  },
+  "pdd.logistics.onlinedelivery.send.address.query": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.send.address.query",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.subsiby.weight.appeal": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.subsiby.weight.appeal",
+    "read_only": false
+  },
+  "pdd.logistics.onlinedelivery.receipt.cancel.apply": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.receipt.cancel.apply",
+    "read_only": false
+  },
+  "pdd.logistics.onlinedelivery.subsiby.appeal.result": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.subsiby.appeal.result",
+    "read_only": true
+  },
+  "pdd.logistics.onlinedelivery.subsiby.shipbill.send": {
+    "access": "seller",
+    "scope": "pdd.logistics.onlinedelivery.subsiby.shipbill.send",
+    "read_only": false
+  }
+}
